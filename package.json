@@ -1,0 +1,17 @@
+{
+  "name": "sephia-web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:worker": "wrangler dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy:worker": "wrangler deploy --env production"
+  },
+  "devDependencies": {
+    "vite": "^8.4.5",
+    "wrangler": "^4.54.0"
+  }
+}

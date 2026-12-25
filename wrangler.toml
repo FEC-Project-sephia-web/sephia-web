@@ -1,0 +1,27 @@
+name = "sephia-chat"
+main = "worker/src/index.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+ENVIRONMENT = "development"
+GEMINI_MODEL = "gemini-2.5-flash-lite"
+
+[[routes]]
+pattern = "www.sephia.fyi/api/chat"
+zone_name = "sephia.fyi"
+
+[[routes]]
+pattern = "sephia.fyi/api/chat"
+zone_name = "sephia.fyi"
+
+[env.production.vars]
+ENVIRONMENT = "production"
+GEMINI_MODEL = "gemini-2.5-flash-lite"
+
+[[env.production.routes]]
+pattern = "www.sephia.fyi/api/chat"
+zone_name = "sephia.fyi"
+
+[[env.production.routes]]
+pattern = "sephia.fyi/api/chat"
+zone_name = "sephia.fyi"
